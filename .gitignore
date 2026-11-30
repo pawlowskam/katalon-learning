@@ -1,0 +1,11 @@
+Reports/
+Libs/
+bin/
+output/
+.classpath
+.project
+.settings/
+*.log
+.idea/
+.vscode/
+*.env
