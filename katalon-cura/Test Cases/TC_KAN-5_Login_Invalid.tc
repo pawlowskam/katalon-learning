@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Valid login on CURA – KAN-6</description>
+   <name>TC_KAN-5_Login_Invalid</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>Magdalena Pawłowska</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7dfeda8c-1b2d-44f0-ab5c-1641de4bfc93</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0e6c3bde-c9d5-4a8d-83e4-13edeb658c6a</testCaseGuid>
+</TestCaseEntity>
