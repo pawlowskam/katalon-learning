@@ -20,4 +20,30 @@
    <comment></comment>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>0e6c3bde-c9d5-4a8d-83e4-13edeb658c6a</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>facd91c4-0993-4550-9045-c2d782eece6b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>851e2ccf-c897-43a1-9409-5d3486eb098d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'John Doe'</defaultValue>
+      <description></description>
+      <id>facd91c4-0993-4550-9045-c2d782eece6b</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'WrongPassword'</defaultValue>
+      <description></description>
+      <id>851e2ccf-c897-43a1-9409-5d3486eb098d</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
 </TestCaseEntity>

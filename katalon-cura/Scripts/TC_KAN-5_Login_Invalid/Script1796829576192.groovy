@@ -24,15 +24,15 @@ WebUI.navigateToUrl('https://katalon-demo-cura.herokuapp.com')
 
 WebUI.click(findTestObject('Page_CURA Healthcare Service/a_btn-make-appointment'))
 
-WebUI.setText(findTestObject('Page_CURA Healthcare Service/input_Username'), 'John Doe')
+WebUI.setText(findTestObject('Page_CURA Healthcare Service/input_Username'), username)
 
-WebUI.setText(findTestObject('Page_CURA Healthcare Service/input_Password'), 'WrongPassword')
+WebUI.setText(findTestObject('Page_CURA Healthcare Service/input_Password'), password)
 
 WebUI.click(findTestObject('Page_CURA Healthcare Service/button_btn-login'))
 
 WebUI.verifyElementText(findTestObject('Page_CURA Healthcare Service/lbl_LoginError'), 'Login failed! Please ensure the username and password are valid.')
 
-WebUI.verifyElementPresent(findTestObject('Page_CURA Healthcare Service/button_btn-login'), 0)
+WebUI.verifyElementPresent(findTestObject('Page_CURA Healthcare Service/button_btn-login'), 5)
 
 WebUI.closeBrowser()
 

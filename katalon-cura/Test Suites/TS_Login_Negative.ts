@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS_Login_Negative</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <maxConcurrentInstances>1</maxConcurrentInstances>
+   <numberOfRerun>3</numberOfRerun>
+   <orchestration>CLASSIC</orchestration>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>c5e786fa-0115-4ecc-9d0f-8b5c9e0424f1</testSuiteGuid>
+   <testCaseLink>
+      <guid>7cf4998a-80b5-44e4-9e84-c4f643aa68cb</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/TC_KAN-5_Login_Invalid</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>8fd75587-7f18-40f5-b76f-6755b0712c7a</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/DF_Login_Invalid</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>8fd75587-7f18-40f5-b76f-6755b0712c7a</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>facd91c4-0993-4550-9045-c2d782eece6b</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>8fd75587-7f18-40f5-b76f-6755b0712c7a</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>851e2ccf-c897-43a1-9409-5d3486eb098d</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
