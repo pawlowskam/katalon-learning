@@ -16,3 +16,4 @@ build
 .project
 
 .cachesettings/web-recorder/
+.temp-*
