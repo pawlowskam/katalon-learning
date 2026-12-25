@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' checkbox-inline ')]</value>
+         <value>//input[@id='chk_hospotal_readmission']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>label</value>
-      <webElementGuid>7862aa44-b434-44ce-b0a8-a38d8c11f6c9</webElementGuid>
+      <webElementGuid>25d1ca3b-a77c-4097-839f-03d5ac68cf16</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>for</name>
       <type>Main</type>
       <value>chk_hospotal_readmission</value>
-      <webElementGuid>5405509b-43d7-4c77-ae31-1d27f7c8470c</webElementGuid>
+      <webElementGuid>c571883a-9f00-4093-9434-4c78b45f2721</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>class</name>
       <type>Main</type>
       <value>checkbox-inline</value>
-      <webElementGuid>85c4b19d-49e4-4c62-8add-68cec6dac29b</webElementGuid>
+      <webElementGuid>9b975de5-e0ed-480b-8451-79e56afbb83a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +55,7 @@
       <value>
                              Apply for hospital readmission
                         </value>
-      <webElementGuid>abcb473d-c8fd-4401-b226-6c9e3e62fe32</webElementGuid>
+      <webElementGuid>c0a265f2-23ff-4e27-b381-b52b621e2270</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-37df5c1840eb803139fc188d832af96c</value>
-      <webElementGuid>b7be9894-636e-4dd5-8c76-bfe96c386960</webElementGuid>
+      <webElementGuid>c18e6e6a-e3aa-4b41-aa3a-a29f01b604ad</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +71,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' checkbox-inline ')]</value>
-      <webElementGuid>677dd82a-2aec-461b-a80b-b4ae5ec7cca1</webElementGuid>
+      <webElementGuid>821902b1-7f2f-4668-9703-bb3f5b4f2a50</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>

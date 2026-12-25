@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' radio-inline ') and (position() = 2)]</value>
+         <value>//input[@id='radio_program_medicaid']</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>label</value>
-      <webElementGuid>8c1f4682-a9aa-483b-a693-aba7f3fe9718</webElementGuid>
+      <webElementGuid>2ee945f3-795e-4789-b4e7-5a95cd1878e4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>radio-inline</value>
-      <webElementGuid>0d6a40af-1e42-4f7b-b23b-046b0b53d533</webElementGuid>
+      <webElementGuid>528e297c-691d-4496-b432-99c5d784d8b0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +47,7 @@
       <value>
                              Medicaid
                         </value>
-      <webElementGuid>57a86ed2-0f0e-4574-9a6e-fac5b83b0a63</webElementGuid>
+      <webElementGuid>a78631cd-86bc-4e03-9d91-78a5d6eb654c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +55,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-0d39e80de245f0bb6baafc0072953f63</value>
-      <webElementGuid>00fb2f53-83ef-43a3-93b1-3ea8af9bc6a2</webElementGuid>
+      <webElementGuid>cc2e70c7-4767-49c9-869b-bcfbba6ebfa1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +63,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' radio-inline ') and (position() = 2)]</value>
-      <webElementGuid>fec7577b-7d8e-4fef-ae17-49b732beaff9</webElementGuid>
+      <webElementGuid>20dc318c-a4dd-4f9a-9063-ed91d5d5626c</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
